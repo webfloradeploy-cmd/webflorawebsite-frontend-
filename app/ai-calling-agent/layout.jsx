@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -146,7 +145,11 @@ export default function AICallingAgentLayout({ children }) {
     buildReviewSchema({
       authorName: "Amitesh Ranjan",
       reviewRating: 5,
-      reviewBody: "Webflora's AI voice agent qualified 500+ daily inbound calls in Hindi and English with zero hold times. Transformed our admissions call center!"
+      reviewBody: "Webflora's AI voice agent qualified 500+ daily inbound calls in Hindi and English with zero hold times. Transformed our admissions call center!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora AI Calling Agent"
+      }
     }),
     buildHowToSchema({
       name: "How We Deploy Custom AI Calling Agents for Your Business",
@@ -194,8 +197,7 @@ export default function AICallingAgentLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="aicalling-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

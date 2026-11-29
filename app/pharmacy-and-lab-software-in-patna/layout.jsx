@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -132,7 +131,11 @@ export default function PharmacyLayout({ children }) {
     buildReviewSchema({
       authorName: "Ankit Kumar",
       reviewRating: 5,
-      reviewBody: "Webflora Pharmacy software solved our medicine expiry leakages with FEFO alerts and fast thermal billing. Best chemist software in Patna!"
+      reviewBody: "Webflora Pharmacy software solved our medicine expiry leakages with FEFO alerts and fast thermal billing. Best chemist software in Patna!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora Pharmacy & Lab Software"
+      }
     }),
     buildHowToSchema({
       name: "How We Set Up Pharmacy & Lab Software in Patna",
@@ -202,8 +205,7 @@ export default function PharmacyLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="pharmacy-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

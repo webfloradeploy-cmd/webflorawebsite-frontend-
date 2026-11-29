@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -132,7 +131,11 @@ export default function HRMSLayout({ children }) {
     buildReviewSchema({
       authorName: "Dr. S. K. Singh",
       reviewRating: 5,
-      reviewBody: "Webflora HRMS transformed attendance tracking and payroll across our faculty and staff in Patna with zero calculation errors."
+      reviewBody: "Webflora HRMS transformed attendance tracking and payroll across our faculty and staff in Patna with zero calculation errors.",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora HRMS & Payroll System"
+      }
     }),
     buildHowToSchema({
       name: "How to Implement Webflora HRMS in Patna, Bihar",
@@ -180,8 +183,7 @@ export default function HRMSLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="hrms-jsonld"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toGraphSchema(jsonLdSchema)) }}
       />

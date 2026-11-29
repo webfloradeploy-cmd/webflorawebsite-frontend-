@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -132,7 +131,11 @@ export default function SchoolLayout({ children }) {
     buildReviewSchema({
       authorName: "Sister Mary",
       reviewRating: 5,
-      reviewBody: "Webflora School ERP automated fee collections and WhatsApp report cards across 650 students in Kankarbagh with zero hassle."
+      reviewBody: "Webflora School ERP automated fee collections and WhatsApp report cards across 650 students in Kankarbagh with zero hassle.",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora School & Coaching ERP"
+      }
     }),
     buildHowToSchema({
       name: "How We Set Up Your School ERP in Patna",
@@ -203,8 +206,7 @@ export default function SchoolLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="school-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

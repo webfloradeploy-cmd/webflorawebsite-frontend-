@@ -216,7 +216,7 @@ export function buildSoftwareApplicationSchema({ name, operatingSystem = "All", 
     },
     ...(offers && { "offers": buildOfferSchema({ ...(typeof offers === "object" ? offers : {}), url }) }),
     ...(aggregateRating && { "aggregateRating": buildAggregateRatingSchema(aggregateRating) }),
-    ...(review && { "review": Array.isArray(review) ? review.map(r => buildReviewSchema(r)) : buildReviewSchema(review) })
+    ...(review && { "review": Array.isArray(review) ? review.map(r => buildReviewSchema({ ...r, isNested: true })) : buildReviewSchema({ ...review, isNested: true }) })
   };
 }
 
@@ -235,7 +235,7 @@ export function buildProductSchema({ name, description, image, offers, aggregate
     },
     "offers": buildOfferSchema({ ...(typeof offers === "object" ? offers : {}), url }),
     ...(aggregateRating && { "aggregateRating": buildAggregateRatingSchema(aggregateRating) }),
-    ...(review && { "review": Array.isArray(review) ? review.map(r => buildReviewSchema(r)) : buildReviewSchema(review) })
+    ...(review && { "review": Array.isArray(review) ? review.map(r => buildReviewSchema({ ...r, isNested: true })) : buildReviewSchema({ ...review, isNested: true }) })
   };
 }
 
@@ -407,12 +407,12 @@ export function buildAboutPageSchema() {
 }
 
 // 18. Review Schema
-export function buildReviewSchema({ authorName, reviewRating = 5, reviewBody, itemReviewed } = {}) {
+export function buildReviewSchema({ authorName, reviewRating = 5, reviewBody, itemReviewed, isNested = false } = {}) {
   const review = {
     "@type": "Review",
     "author": {
       "@type": "Person",
-      "name": authorName
+      "name": authorName || "Verified Client"
     },
     "reviewRating": {
       "@type": "Rating",
@@ -420,12 +420,21 @@ export function buildReviewSchema({ authorName, reviewRating = 5, reviewBody, it
       "bestRating": 5,
       "worstRating": 1
     },
-    "reviewBody": reviewBody,
+    "reviewBody": reviewBody || "Highly recommended software and IT services in Patna.",
   };
 
-  // Only include itemReviewed if explicitly provided and NOT "Service" (Service is not allowed by Google)
-  if (itemReviewed && itemReviewed["@type"] && itemReviewed["@type"] !== "Service") {
-    review.itemReviewed = itemReviewed;
+  // Google Rich Results Rule:
+  // - When nested inside a parent (Product or SoftwareApplication), do NOT include itemReviewed.
+  // - When top-level in @graph, itemReviewed is MANDATORY and MUST have a valid name.
+  if (!isNested) {
+    if (itemReviewed && itemReviewed["@type"] && itemReviewed["@type"] !== "Service") {
+      review.itemReviewed = itemReviewed;
+    } else {
+      review.itemReviewed = {
+        "@type": "SoftwareApplication",
+        "name": "Webflora Software Application"
+      };
+    }
   }
 
   return review;

@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -136,7 +135,11 @@ export default function BillingLayout({ children }) {
     buildReviewSchema({
       authorName: "Manoj Kumar",
       reviewRating: 5,
-      reviewBody: "Webflora FastPOS generates bills in 0.8 seconds and cut our counter checkout queues by 70%. Best GST billing software in Patna."
+      reviewBody: "Webflora FastPOS generates bills in 0.8 seconds and cut our counter checkout queues by 70%. Best GST billing software in Patna.",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora FastPOS Billing Software"
+      }
     }),
     buildHowToSchema({
       name: "How to Set Up GST Billing Software for Your Shop in Patna",
@@ -199,8 +202,7 @@ export default function BillingLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="billing-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

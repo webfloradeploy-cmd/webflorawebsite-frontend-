@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -132,7 +131,11 @@ export default function CRMLayout({ children }) {
     buildReviewSchema({
       authorName: "Vikram Malhotra",
       reviewRating: 5,
-      reviewBody: "Webflora CRM streamlined our real estate site visit bookings and recovered ₹1.4 Cr in closed deals. Outstanding support in Patna!"
+      reviewBody: "Webflora CRM streamlined our real estate site visit bookings and recovered ₹1.4 Cr in closed deals. Outstanding support in Patna!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora CRM Software"
+      }
     }),
     buildHowToSchema({
       name: "How We Set Up Your Custom CRM in Patna",
@@ -195,8 +198,7 @@ export default function CRMLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="crm-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

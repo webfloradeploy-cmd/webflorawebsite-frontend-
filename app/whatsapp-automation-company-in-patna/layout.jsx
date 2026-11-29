@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -131,7 +130,11 @@ export default function WhatsAppLayout({ children }) {
     buildReviewSchema({
       authorName: "Rahul Kumar",
       reviewRating: 5,
-      reviewBody: "Webflora set up our official Meta WhatsApp API with zero ban risk and automated 48-hour follow-up sequences. Increased site visits by 48%!"
+      reviewBody: "Webflora set up our official Meta WhatsApp API with zero ban risk and automated 48-hour follow-up sequences. Increased site visits by 48%!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora WhatsApp Automation Platform"
+      }
     }),
     buildHowToSchema({
       name: "How We Set Up Official WhatsApp Automation in Patna",
@@ -200,8 +203,7 @@ export default function WhatsAppLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="whatsapp-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

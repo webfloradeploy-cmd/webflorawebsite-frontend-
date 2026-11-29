@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -129,7 +128,11 @@ export default function EHRLayout({ children }) {
     buildReviewSchema({
       authorName: "Dr. Rajesh V. Verma",
       reviewRating: 5,
-      reviewBody: "Webflora built our custom hospital EMR system with voice transcription and HIPAA security. Flawless execution and support!"
+      reviewBody: "Webflora built our custom hospital EMR system with voice transcription and HIPAA security. Flawless execution and support!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora Hospital EHR & EMR Software"
+      }
     }),
     buildHowToSchema({
       name: "How to Implement Custom EHR Software for Hospitals & Clinics",
@@ -177,8 +180,7 @@ export default function EHRLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="ehr-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

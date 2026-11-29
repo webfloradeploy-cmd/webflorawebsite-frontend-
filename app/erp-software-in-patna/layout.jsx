@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -132,7 +131,11 @@ export default function ERPLayout({ children }) {
     buildReviewSchema({
       authorName: "Anand Prakash",
       reviewRating: 5,
-      reviewBody: "Webflora ERP synchronized our 3 godowns and manufacturing unit across Patna and Hajipur. Unmatched reliability and local support!"
+      reviewBody: "Webflora ERP synchronized our 3 godowns and manufacturing unit across Patna and Hajipur. Unmatched reliability and local support!",
+      itemReviewed: {
+        "@type": "SoftwareApplication",
+        "name": "Webflora Enterprise ERP Software"
+      }
     }),
     buildHowToSchema({
       name: "How We Implement Your Custom ERP in Patna",
@@ -195,8 +198,7 @@ export default function ERPLayout({ children }) {
 
   return (
     <>
-      <Script
-        id="erp-ld-json"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(toGraphSchema(jsonLdSchema)),

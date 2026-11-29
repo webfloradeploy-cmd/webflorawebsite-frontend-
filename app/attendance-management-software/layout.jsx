@@ -1,4 +1,3 @@
-import Script from "next/script";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -190,8 +189,7 @@ const jsonLdSchema = [
 export default function AttendanceLayout({ children }) {
   return (
     <>
-      <Script
-        id="attendance-jsonld"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(toGraphSchema(jsonLdSchema)) }}
       />
