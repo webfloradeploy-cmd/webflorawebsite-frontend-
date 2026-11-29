@@ -131,7 +131,7 @@ export default function EHRLayout({ children }) {
       reviewBody: "Webflora built our custom hospital EMR system with voice transcription and HIPAA security. Flawless execution and support!",
       itemReviewed: {
         "@type": "SoftwareApplication",
-        "name": "Webflora Hospital EHR & EMR Software"
+        "name": "Webflora Custom EHR & EMR Electronic Health Records Software"
       }
     }),
     buildHowToSchema({
