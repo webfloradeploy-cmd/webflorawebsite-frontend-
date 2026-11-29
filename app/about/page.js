@@ -303,7 +303,7 @@ const aboutFaqs = [
   },
   {
     question: "Where is Webflora Technologies located?",
-    answer: "Webflora Technologies is located at NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar, 800016, India, and serves startups, businesses, coaching institutes, and enterprises across Bihar and India.",
+    answer: "Webflora Technologies is located at Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027, and serves startups, businesses, coaching institutes, and enterprises across Bihar and India.",
     icon: "lucide:map-pin"
   },
   {

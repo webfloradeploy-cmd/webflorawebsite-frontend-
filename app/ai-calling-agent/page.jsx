@@ -40,6 +40,7 @@ import {
   ChevronDown
 } from "lucide-react";
 import ClientMarquee from "../Components/ClientMarquee";
+import RelatedSoftwareSection from "../Components/RelatedSoftwareSection";
 
 // ==========================================
 // INTERACTIVE AUDIO / CALL SIMULATOR COMPONENT
@@ -123,11 +124,10 @@ function LiveCallVisualizer() {
             <button
               key={i}
               onClick={() => setActiveTab(i)}
-              className={`px-2.5 py-1 rounded-lg text-[11px] font-medium transition-all ${
-                activeTab === i
-                  ? "bg-[#FF3B00] text-white shadow-md"
-                  : "text-neutral-400 hover:text-white"
-              }`}
+              className={`px-2.5 py-1 rounded-lg text-[11px] font-medium transition-all ${activeTab === i
+                ? "bg-[#FF3B00] text-white shadow-md"
+                : "text-neutral-400 hover:text-white"
+                }`}
             >
               Scenario {i + 1}
             </button>
@@ -138,7 +138,7 @@ function LiveCallVisualizer() {
       {/* Live Audio Visualizer Bars */}
       <div className="my-3.5 p-3 rounded-xl bg-black/60 border border-white/5 flex items-center justify-between gap-3 relative z-10">
         <div className="flex items-center gap-2.5">
-          <button 
+          <button
             onClick={() => setIsPlaying(!isPlaying)}
             className="w-8 h-8 rounded-lg bg-white/10 hover:bg-[#FF3B00] text-white flex items-center justify-center transition-colors"
           >
@@ -176,13 +176,12 @@ function LiveCallVisualizer() {
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: idx * 0.12 }}
-            className={`flex items-start gap-2.5 p-2.5 rounded-xl text-xs ${
-              item.speaker === "agent"
-                ? "bg-[#FF3B00]/10 border border-[#FF3B00]/30 text-white ml-0 mr-4"
-                : item.speaker === "user"
+            className={`flex items-start gap-2.5 p-2.5 rounded-xl text-xs ${item.speaker === "agent"
+              ? "bg-[#FF3B00]/10 border border-[#FF3B00]/30 text-white ml-0 mr-4"
+              : item.speaker === "user"
                 ? "bg-white/5 border border-white/10 text-neutral-200 ml-4 mr-0"
                 : "bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 font-mono text-[11px]"
-            }`}
+              }`}
           >
             {item.speaker === "agent" && (
               <div className="w-5 h-5 rounded-md bg-[#FF3B00] flex items-center justify-center shrink-0 mt-0.5 text-white">
@@ -225,9 +224,8 @@ function CustomFAQAccordion({ items }) {
         return (
           <div
             key={idx}
-            className={`rounded-2xl border transition-all duration-300 overflow-hidden ${
-              isOpen ? "bg-white/[0.04] border-[#FF3B00]/40 shadow-[0_0_25px_rgba(255,59,0,0.1)]" : "bg-white/[0.02] border-white/5 hover:border-white/10"
-            }`}
+            className={`rounded-2xl border transition-all duration-300 overflow-hidden ${isOpen ? "bg-white/[0.04] border-[#FF3B00]/40 shadow-[0_0_25px_rgba(255,59,0,0.1)]" : "bg-white/[0.02] border-white/5 hover:border-white/10"
+              }`}
           >
             <button
               onClick={() => setOpenIdx(isOpen ? null : idx)}
@@ -314,10 +312,10 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 min-h-[90vh] lg:min-h-[85vh] flex items-center justify-center pt-24 pb-12 lg:pt-28 lg:pb-10 px-4 sm:px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-          
+
           {/* Left Column: SEO Headings, Descriptions, CTA */}
           <div className="lg:col-span-6 flex flex-col space-y-4 text-left">
-            
+
             {/* Trust Pill */}
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/10 backdrop-blur-md w-fit">
               <span className="flex h-2 w-2 relative">
@@ -352,7 +350,7 @@ export default function AICallingAgentPage() {
                 <span>Build Your AI Calling Agent</span>
                 <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </Link>
-              
+
               <Link
                 href="/contact"
                 className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl border border-white/15 bg-white/5 hover:bg-white/10 text-white text-xs sm:text-sm font-semibold backdrop-blur-md transition-all duration-300 hover:border-white/30"
@@ -396,14 +394,14 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-gradient-to-b from-transparent via-[#050505] to-transparent">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
                 Direct Definition & Understanding
               </div>
-              
+
               <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
                 What Is an <span className="text-[#FF3B00]">AI Calling Agent</span>?
               </h2>
@@ -413,7 +411,7 @@ export default function AICallingAgentPage() {
               </p>
 
               <p className="text-neutral-400 leading-relaxed font-light">
-                Unlike traditional legacy IVR systems that force users through rigid press-button keypad menus (<em className="text-neutral-300">"Press 1 for Sales, Press 2 for Support"</em>), AI calling agents listen dynamically to full sentences, understand context, adapt responses in real time, extract parameters, and perform complex business actions automatically.
+                Unlike traditional legacy IVR systems that force users through rigid press-button keypad menus (<em className="text-neutral-300">&quot;Press 1 for Sales, Press 2 for Support&quot;</em>), AI calling agents listen dynamically to full sentences, understand context, adapt responses in real time, extract parameters, and perform complex business actions automatically.
               </p>
 
               <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/10 space-y-3">
@@ -466,7 +464,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Automated Business Workflows
@@ -475,7 +473,7 @@ export default function AICallingAgentPage() {
               Turn Every Business Call Into an <span className="text-[#FF3B00]">Automated Workflow</span>
             </h2>
             <p className="text-neutral-300 font-light text-base md:text-lg">
-              Your sales and support teams shouldn't have to spend hours making repetitive calls. Our AI calling agents handle routine conversations automatically while your team focuses on closing high-value deals.
+              Your sales and support teams shouldn&apos;t have to spend hours making repetitive calls. Our AI calling agents handle routine conversations automatically while your team focuses on closing high-value deals.
             </p>
           </div>
 
@@ -548,7 +546,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-[#050505]">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Comprehensive Feature Engine
@@ -603,7 +601,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Vertical Customization
@@ -681,7 +679,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-[#050505]">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Operational Impact
@@ -746,7 +744,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Step-By-Step Architecture
@@ -813,7 +811,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-[#050505]">
         <div className="max-w-5xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Comparative Analysis
@@ -863,7 +861,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="p-8 md:p-14 rounded-3xl bg-gradient-to-br from-[#0c0c0e] via-[#08080a] to-[#120804] border border-white/10 relative overflow-hidden shadow-2xl">
             <div className="absolute top-0 right-0 w-96 h-96 bg-[#FF3B00]/10 blur-[100px] pointer-events-none" />
 
@@ -875,7 +873,7 @@ export default function AICallingAgentPage() {
                 Your Business. <span className="text-[#FF3B00]">Your AI Calling Agent.</span>
               </h2>
               <p className="text-lg text-neutral-300 font-light leading-relaxed">
-                Every business has a distinct customer journey and calling process. That's why Webflora Technologies never relies on a one-size-fits-all voice template. We design AI calling agents architected around your specific business objectives, customer questions, compliance requirements, and sales targets.
+                Every business has a distinct customer journey and calling process. That&apos;s why Webflora Technologies never relies on a one-size-fits-all voice template. We design AI calling agents architected around your specific business objectives, customer questions, compliance requirements, and sales targets.
               </p>
               <p className="text-neutral-400 font-light leading-relaxed text-sm">
                 Whether you need an outbound engine for real estate site visits, education admissions, healthcare reminders, or large-scale customer support, we construct the custom logic, prompt engineering, and API pipelines to match your needs perfectly.
@@ -900,7 +898,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-[#050505]">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Ecosystem Connectivity
@@ -949,9 +947,9 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5">
         <div className="max-w-7xl mx-auto">
-          
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
+
             <div className="lg:col-span-5 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
                 Engineering Authority
@@ -1003,7 +1001,7 @@ export default function AICallingAgentPage() {
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8 border-b border-white/5 bg-gradient-to-b from-black via-[#110500] to-black">
         <div className="max-w-5xl mx-auto text-center space-y-8">
-          
+
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#FF3B00]/40 bg-[#FF3B00]/10 text-[#FF3B00] text-xs font-mono font-bold uppercase tracking-wider">
             Start Your Voice Automation Journey
           </div>
@@ -1041,12 +1039,17 @@ export default function AICallingAgentPage() {
         </div>
       </section>
 
+      {/* -------------------------------------------------------------------- */}
+      {/* RELATED SOFTWARE SUITE & INTERNAL ECOSYSTEM LINKS                    */}
+      {/* -------------------------------------------------------------------- */}
+      <RelatedSoftwareSection currentSlug="/ai-calling-agent" />
+
       {/* ========================================================================= */}
       {/* SECTION 13: FAQ (COMPREHENSIVE FOR AEO & SEO) */}
       {/* ========================================================================= */}
       <section className="relative z-10 py-24 px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          
+
           <div className="text-center mb-16 space-y-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#FF3B00]/30 bg-[#FF3B00]/5 text-[#FF3B00] text-xs font-mono font-semibold uppercase tracking-wider">
               Answers & Architecture
@@ -1086,10 +1089,10 @@ export default function AICallingAgentPage() {
                   "telephone": "+918540814729",
                   "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri",
+                    "streetAddress": "Mother Teresa Path, West Ramkrishna Nagar",
                     "addressLocality": "Patna",
                     "addressRegion": "Bihar",
-                    "postalCode": "800016",
+                    "postalCode": "800027",
                     "addressCountry": "IN"
                   }
                 },

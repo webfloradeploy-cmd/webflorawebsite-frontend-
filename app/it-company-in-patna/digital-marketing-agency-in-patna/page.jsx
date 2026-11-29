@@ -1319,7 +1319,7 @@ export default function DigitalMarketingPatnaPage() {
                     <Phone className="w-4 h-4 text-[#ff3b00]" /> +91 8540814729
                   </a>
                   <div className="text-[10px] sm:text-xs text-neutral-300 mt-1.5 sm:mt-2 font-mono">
-                    Saketpuri, Bajar Samiti, Patna, Bihar – 800016
+                    Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar – 800027
                   </div>
                 </div>
               </div>
@@ -1371,7 +1371,7 @@ export default function DigitalMarketingPatnaPage() {
                   <li><Link href="/about" className="hover:text-white transition">About Webflora Technologies</Link></li>
                   <li><Link href="/why-webflora" className="hover:text-white transition">Why Choose Webflora</Link></li>
                   <li><Link href="/compare/custom-software-vs-saas" className="hover:text-white transition">Custom vs SaaS Analysis</Link></li>
-                  <li><Link href="/contact" className="hover:text-white transition">Visit Patna Office (Saketpuri)</Link></li>
+                  <li><Link href="/contact" className="hover:text-white transition">Visit Patna Office (Ramkrishna Nagar)</Link></li>
                 </ul>
               </div>
             </div>

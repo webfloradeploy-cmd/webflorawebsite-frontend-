@@ -298,10 +298,10 @@ export default function ContactPage() {
             <div>
               <p className="text-white/70 text-[9px] font-black tracking-[0.4em] uppercase mb-3">Headquarters</p>
               <h3 className="text-sm font-bold text-gray-300 leading-relaxed mb-4">
-                NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar, 800016, India
+                Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027
               </h3>
               <a
-                href="https://maps.app.goo.gl/7NaCiVttuDvndmzK9"
+                href="https://www.google.com/maps/search/?api=1&query=Mother+Teresa+Path,+West+Ramkrishna+Nagar,+Patna,+Bihar+800027"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-3 text-[10px] md:text-xs font-black text-white group-hover:gap-5 transition-all"

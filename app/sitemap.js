@@ -30,6 +30,13 @@ export default async function sitemap() {
     { route: "/industries", priority: 0.8 },
     { route: "/electronic-health-records-software", priority: 0.8 },
     { route: "/attendance-management-software", priority: 0.85 },
+    { route: "/hrms-software-in-patna", priority: 0.9 },
+    { route: "/crm-software-in-patna", priority: 0.9 },
+    { route: "/erp-software-in-patna", priority: 0.9 },
+    { route: "/billing-software-in-patna", priority: 0.9 },
+    { route: "/school-erp-software-in-patna", priority: 0.9 },
+    { route: "/whatsapp-automation-company-in-patna", priority: 0.95 },
+    { route: "/pharmacy-and-lab-software-in-patna", priority: 0.9 },
     { route: "/faq", priority: 0.8 },
 
     // Core Service Pages

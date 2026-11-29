@@ -46,6 +46,91 @@ const nextConfig = {
         destination: '/it-company-in-patna/software-development-company-in-patna',
         permanent: true,
       },
+      {
+        source: '/hrms-software',
+        destination: '/hrms-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/crm-software',
+        destination: '/crm-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/erp-software',
+        destination: '/erp-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/billing-software',
+        destination: '/billing-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/billing-and-inventory-software',
+        destination: '/billing-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/school-erp-software',
+        destination: '/school-erp-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/school-management-software',
+        destination: '/school-erp-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/coaching-institute-software',
+        destination: '/school-erp-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/whatsapp-automation',
+        destination: '/whatsapp-automation-company-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/whatsapp-automation-company',
+        destination: '/whatsapp-automation-company-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/whatsapp-chatbot-patna',
+        destination: '/whatsapp-automation-company-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/whatsapp-business-api-provider-patna',
+        destination: '/whatsapp-automation-company-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/pharmacy-and-lab-software',
+        destination: '/pharmacy-and-lab-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/medical-store-software-in-patna',
+        destination: '/pharmacy-and-lab-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/pathology-lab-software-in-patna',
+        destination: '/pharmacy-and-lab-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/medical-store-billing-software-patna',
+        destination: '/pharmacy-and-lab-software-in-patna',
+        permanent: true,
+      },
+      {
+        source: '/pathology-lab-software-patna',
+        destination: '/pharmacy-and-lab-software-in-patna',
+        permanent: true,
+      },
     ];
   }, 
   

@@ -193,10 +193,10 @@ export default async function CityLandingPage({ params }: Props) {
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "NMCH College Road, Saketpuri",
+      "streetAddress": "Mother Teresa Path, West Ramkrishna Nagar",
       "addressLocality": "Patna",
       "addressRegion": "Bihar",
-      "postalCode": "800016",
+      "postalCode": "800027",
       "addressCountry": "IN"
     },
     "telephone": "+918540814729",

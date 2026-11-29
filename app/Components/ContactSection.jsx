@@ -51,7 +51,7 @@ export default function ContactSection() {
               {
                 icon: MapPin,
                 title: "LOCATION",
-                value: "NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar, 800016, India",
+                value: "Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027",
               },
               {
                 icon: Phone,

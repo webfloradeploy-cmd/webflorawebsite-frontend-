@@ -137,7 +137,7 @@ const jsonLdSchema = [
   }),
   buildLocalBusinessSchema({
     name: "Webflora Technologies - Digital Marketing Agency Patna",
-    description: "MSME-registered digital marketing agency and SEO company based at Saketpuri, Bajar Samiti, Patna, Bihar.",
+    description: "MSME-registered digital marketing agency and SEO company based at Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027.",
     image: marketingPhotoUrl
   }),
   buildProfessionalServiceSchema({

@@ -202,7 +202,7 @@ export default function PrivacyPolicy() {
             <h2 className="text-2xl font-semibold text-white mb-6">11. Contact Us</h2>
             <div className="p-8 rounded-3xl bg-gradient-to-br from-white/5 to-transparent border border-white/10">
               <p className="text-white font-medium mb-1">Webflora Technologies</p>
-              <p className="text-sm text-neutral-500 mb-4">NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar, 800016, India</p>
+              <p className="text-sm text-neutral-500 mb-4">Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027</p>
               <div className="flex flex-wrap gap-4">
                 <a 
                   href="mailto:hello@webfloratechnologies.com" 

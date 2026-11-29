@@ -56,7 +56,7 @@ export const metadata = {
     "saas product development company patna",
     "software development company boring road patna",
     "software development company kankarbagh patna",
-    "software development company saketpuri patna",
+    "software development company ramkrishna nagar patna",
     "webflora technologies software development"
   ],
   alternates: {
@@ -96,7 +96,7 @@ const softwareFaqs = [
   },
   {
     question: "Is Webflora Technologies a software development company in Patna?",
-    answer: "Yes. Webflora Technologies is a Patna-based software development and digital solutions company with its headquarters at Saketpuri, Bajar Samiti, Patna, Bihar."
+    answer: "Yes. Webflora Technologies is a Patna-based software development and digital solutions company with its headquarters at Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027."
   },
   {
     question: "What software does Webflora Technologies develop?",

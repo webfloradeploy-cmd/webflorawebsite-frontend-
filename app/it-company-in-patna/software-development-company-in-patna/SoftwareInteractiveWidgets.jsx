@@ -41,14 +41,91 @@ import {
   Activity,
   Sliders,
   Send,
-  Loader2
+  Loader2,
+  Receipt,
+  MessageSquare,
 } from "lucide-react";
 
 /* ── 1. SERVICES TABS WIDGET ── */
+const SERVICE_META = {
+  erp: {
+    icon: Server,
+    badge: "ENTERPRISE ERP",
+    color: "bg-indigo-500/15 text-indigo-400 border-indigo-500/30",
+    badgeColor: "bg-indigo-500/10 text-indigo-300 border-indigo-500/20",
+    linkText: "View Full ERP Software",
+    href: "/erp-software-in-patna",
+  },
+  crm: {
+    icon: Users,
+    badge: "LEADS & PIPELINE",
+    color: "bg-cyan-500/15 text-cyan-400 border-cyan-500/30",
+    badgeColor: "bg-cyan-500/10 text-cyan-300 border-cyan-500/20",
+    linkText: "View Sales CRM",
+    href: "/crm-software-in-patna",
+  },
+  hrms: {
+    icon: Clock,
+    badge: "HRMS & PAYROLL",
+    color: "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
+    badgeColor: "bg-emerald-500/10 text-emerald-300 border-emerald-500/20",
+    linkText: "View HRMS & Biometric",
+    href: "/hrms-software-in-patna",
+  },
+  hospital: {
+    icon: Heart,
+    badge: "HEALTHCARE EMR",
+    color: "bg-red-500/15 text-red-400 border-red-500/30",
+    badgeColor: "bg-red-500/10 text-red-300 border-red-500/20",
+    linkText: "View Clinical EHR",
+    href: "/electronic-health-records-software",
+  },
+  school: {
+    icon: GraduationCap,
+    badge: "EDUCATION SUITE",
+    color: "bg-sky-500/15 text-sky-400 border-sky-500/30",
+    badgeColor: "bg-sky-500/10 text-sky-300 border-sky-500/20",
+    linkText: "View School & Parent App",
+    href: "/school-erp-software-in-patna",
+  },
+  inventory: {
+    icon: Layers,
+    badge: "MULTI-GODOWN",
+    color: "bg-amber-500/15 text-amber-400 border-amber-500/30",
+    badgeColor: "bg-amber-500/10 text-amber-300 border-amber-500/20",
+    linkText: "View Multi-Godown ERP",
+    href: "/erp-software-in-patna",
+  },
+  billing: {
+    icon: Receipt,
+    badge: "FAST POS & GST",
+    color: "bg-orange-500/15 text-orange-400 border-orange-500/30",
+    badgeColor: "bg-orange-500/10 text-orange-300 border-orange-500/20",
+    linkText: "View Thermal POS Billing",
+    href: "/billing-software-in-patna",
+  },
+  ai: {
+    icon: Sparkles,
+    badge: "AI & AUTOMATION",
+    color: "bg-purple-500/15 text-purple-400 border-purple-500/30",
+    badgeColor: "bg-purple-500/10 text-purple-300 border-purple-500/20",
+    linkText: "View WhatsApp API & AI",
+    href: "/whatsapp-automation-company-in-patna",
+  },
+};
+
 export function ServicesTabsWidget({ servicesBreakdown = [] }) {
   const [activeTab, setActiveTab] = useState(servicesBreakdown[0]?.id || "erp");
 
   const currentService = servicesBreakdown.find((s) => s.id === activeTab) || servicesBreakdown[0];
+  const activeMeta = SERVICE_META[currentService?.id] || {
+    icon: Code2,
+    badge: "MODULE",
+    color: "bg-white/5 text-[#ff5722] border-white/10",
+    badgeColor: "bg-white/5 text-neutral-300 border-white/10",
+    linkText: "Learn More",
+    href: currentService?.learnMoreUrl || "#contact",
+  };
 
   return (
     <div className="w-full">
@@ -56,19 +133,20 @@ export function ServicesTabsWidget({ servicesBreakdown = [] }) {
       <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
         {servicesBreakdown.map((s) => {
           const isActive = activeTab === s.id;
-          const IconComp = s.icon || Code2;
+          const meta = SERVICE_META[s.id] || { icon: s.icon || Code2 };
+          const IconComp = meta.icon;
           return (
             <button
               key={s.id}
               onClick={() => setActiveTab(s.id)}
               aria-label={`View ${s.title} details`}
-              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 ${
+              className={`flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-300 cursor-pointer ${
                 isActive
-                  ? "bg-[#d93200] text-white shadow-[0_0_20px_rgba(217,50,0,0.4)]"
+                  ? "bg-[#d93200] text-white shadow-[0_0_20px_rgba(217,50,0,0.4)] scale-105"
                   : "bg-white/5 text-neutral-300 hover:text-white hover:bg-white/10 border border-white/10"
               }`}
             >
-              <IconComp className="w-4 h-4" />
+              <IconComp className="w-4 h-4 shrink-0" />
               <span>{s.title}</span>
             </button>
           );
@@ -77,16 +155,16 @@ export function ServicesTabsWidget({ servicesBreakdown = [] }) {
 
       {/* Active Service Showcase Card */}
       {currentService && (
-        <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 shadow-2xl relative overflow-hidden">
+        <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#161616] via-[#101010] to-[#0a0a0a] border border-white/10 shadow-2xl relative overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-8">
             <div className="lg:col-span-6 space-y-5">
               <div className="flex items-center gap-3">
-                <div className="w-12 h-12 rounded-2xl bg-[#d93200]/15 border border-[#d93200]/40 flex items-center justify-center text-[#ff5722]">
-                  {React.createElement(currentService.icon || Code2, { className: "w-6 h-6" })}
+                <div className={`w-12 h-12 rounded-2xl flex items-center justify-center border shadow-md ${activeMeta.color}`}>
+                  {React.createElement(activeMeta.icon || Code2, { className: "w-6 h-6" })}
                 </div>
                 <div>
                   <span className="text-xs font-mono uppercase tracking-wider text-orange-300 font-bold block">
-                    Core Capability
+                    Core Capability • {activeMeta.badge}
                   </span>
                   <h3 className="text-xl sm:text-2xl font-bold text-white">
                     {currentService.headline || currentService.title}
@@ -146,24 +224,48 @@ export function ServicesTabsWidget({ servicesBreakdown = [] }) {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               <span>Full Custom Architecture & Code Ownership</span>
             </div>
-            <Link
-              href="#contact"
-              className="px-6 py-2.5 rounded-full bg-[#d93200] hover:bg-[#ff3b00] text-white text-xs sm:text-sm font-bold tracking-wide transition-all shadow-[0_0_15px_rgba(217,50,0,0.3)]"
-            >
-              Consult for {currentService.title} →
-            </Link>
+            <div className="flex flex-wrap items-center gap-3">
+              {activeMeta.href && (
+                <Link
+                  href={activeMeta.href}
+                  className="px-5 py-2.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white text-xs sm:text-sm font-semibold transition flex items-center gap-1.5"
+                >
+                  <span>{activeMeta.linkText}</span>
+                  <ArrowRight size={13} />
+                </Link>
+              )}
+              <Link
+                href="#contact"
+                className="px-6 py-2.5 rounded-full bg-[#d93200] hover:bg-[#ff3b00] text-white text-xs sm:text-sm font-bold tracking-wide transition-all shadow-[0_0_15px_rgba(217,50,0,0.3)]"
+              >
+                Consult for {currentService.title} →
+              </Link>
+            </div>
           </div>
         </div>
       )}
 
       {/* Quick 8-Services Grid Browser */}
       <div className="mt-12">
-        <div className="text-xs font-mono uppercase tracking-wider text-neutral-300 font-semibold mb-4 text-center">
-          All 8 Core Development Capabilities at a Glance
+        <div className="text-center mb-6 space-y-1">
+          <span className="text-xs font-mono uppercase tracking-widest text-[#FF3B00] font-bold">
+            Interactive Product Explorer
+          </span>
+          <h3 className="text-base sm:text-lg font-bold text-white">
+            All 8 Core Development Capabilities at a Glance
+          </h3>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {servicesBreakdown.map((item) => {
-            const IconC = item.icon || Code2;
+            const meta = SERVICE_META[item.id] || {
+              icon: item.icon || Code2,
+              badge: "MODULE",
+              color: "bg-white/5 text-[#ff5722] border-white/10",
+              badgeColor: "bg-white/5 text-neutral-300 border-white/10",
+              linkText: "Learn More",
+              href: item.learnMoreUrl || "#contact",
+            };
+            const IconC = meta.icon;
             const isActive = activeTab === item.id;
             return (
               <div
@@ -172,26 +274,39 @@ export function ServicesTabsWidget({ servicesBreakdown = [] }) {
                 role="button"
                 tabIndex={0}
                 onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") setActiveTab(item.id); }}
-                className={`p-5 rounded-2xl cursor-pointer transition-all duration-300 border ${
+                className={`p-5 rounded-2xl cursor-pointer transition-all duration-300 border flex flex-col justify-between text-left group ${
                   isActive
-                    ? "bg-[#d93200]/15 border-[#d93200] shadow-[0_0_20px_rgba(217,50,0,0.25)]"
-                    : "bg-white/[0.02] hover:bg-white/[0.06] border-white/10 hover:border-white/20"
+                    ? "bg-[#d93200]/15 border-[#d93200] shadow-[0_0_25px_rgba(217,50,0,0.3)] scale-[1.02]"
+                    : "bg-gradient-to-b from-[#141414] to-[#0A0A0A] hover:bg-[#181818] border-white/10 hover:border-white/20"
                 }`}
               >
-                <div className="flex items-center justify-between mb-3">
-                  <div className={`w-9 h-9 rounded-xl flex items-center justify-center ${
-                    isActive ? "bg-[#d93200] text-white" : "bg-white/5 text-[#ff5722]"
-                  }`}>
-                    <IconC className="w-5 h-5" />
+                <div>
+                  <div className="flex items-center justify-between mb-3">
+                    <div className={`w-10 h-10 rounded-xl flex items-center justify-center border shadow-sm transition-transform group-hover:scale-105 ${
+                      isActive ? "bg-[#d93200] text-white border-[#d93200]" : meta.color
+                    }`}>
+                      <IconC className="w-5 h-5" />
+                    </div>
+                    <span className={`text-[9px] font-mono font-bold px-2 py-0.5 rounded-full border ${meta.badgeColor}`}>
+                      {meta.badge}
+                    </span>
                   </div>
-                  <span className="text-[10px] font-mono text-neutral-300 uppercase">
-                    Module
-                  </span>
+                  <h4 className="text-sm font-bold text-white mb-1.5 group-hover:text-white transition-colors">
+                    {item.title}
+                  </h4>
+                  <p className="text-neutral-400 text-xs line-clamp-3 font-light leading-relaxed">
+                    {item.description}
+                  </p>
                 </div>
-                <h4 className="text-sm font-bold text-white mb-1">{item.title}</h4>
-                <p className="text-neutral-300 text-xs line-clamp-2 font-light">
-                  {item.description}
-                </p>
+
+                <Link
+                  href={meta.href}
+                  onClick={(e) => e.stopPropagation()}
+                  className="mt-4 pt-3 border-t border-white/[0.08] flex items-center justify-between text-xs font-semibold text-[#FF3B00] hover:text-white transition-colors"
+                >
+                  <span>{meta.linkText}</span>
+                  <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
+                </Link>
               </div>
             );
           })}

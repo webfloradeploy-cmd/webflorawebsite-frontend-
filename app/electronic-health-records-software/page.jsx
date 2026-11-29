@@ -24,6 +24,7 @@ import SafeIcon from "../it-company-in-patna/components/client/SafeIcon";
 import ClientMarquee from "../Components/ClientMarquee";
 import FaqSection from "../it-company-in-patna/components/FaqSection";
 import WhyChooseSection from "../Components/WhyChooseSection";
+import RelatedSoftwareSection from "../Components/RelatedSoftwareSection";
 import {
   buildSoftwareApplicationSchema,
   buildProductSchema,
@@ -508,7 +509,7 @@ export default function EHRSoftwarePage() {
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-emerald-500 font-bold mt-0.5">✓</span>
-                  <span><strong className="text-white">Customizable Panels:</strong> Built precisely around your clinic's workflows and specialties.</span>
+                  <span><strong className="text-white">Customizable Panels:</strong> Built precisely around your clinic&apos;s workflows and specialties.</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-emerald-500 font-bold mt-0.5">✓</span>
@@ -612,7 +613,7 @@ export default function EHRSoftwarePage() {
                 </div>
                 
                 <p className="text-neutral-300 text-sm font-light leading-relaxed">
-                  "Webflora Technologies replaced our legacy EMR system with a fully customized, HIPAA-compliant electronic health records platform. Our doctors now save over 2 hours every day using the built-in AI voice dictation. Best of all, we completely eliminated monthly per-user licensing fees."
+                  &ldquo;Webflora Technologies replaced our legacy EMR system with a fully customized, HIPAA-compliant electronic health records platform. Our doctors now save over 2 hours every day using the built-in AI voice dictation. Best of all, we completely eliminated monthly per-user licensing fees.&rdquo;
                 </p>
               </div>
 
@@ -641,7 +642,7 @@ export default function EHRSoftwarePage() {
                 </div>
 
                 <p className="text-neutral-300 text-sm font-light leading-relaxed">
-                  "The custom medical billing and digital prescription system Webflora built for our clinic is incredible. Patient records sync instantly across our OPD desks, lab report portals, and WhatsApp notification gateways. Highly recommended healthcare developers!"
+                  &ldquo;The custom medical billing and digital prescription system Webflora built for our clinic is incredible. Patient records sync instantly across our OPD desks, lab report portals, and WhatsApp notification gateways. Highly recommended healthcare developers!&rdquo;
                 </p>
               </div>
 
@@ -670,7 +671,7 @@ export default function EHRSoftwarePage() {
                 </div>
 
                 <p className="text-neutral-300 text-sm font-light leading-relaxed">
-                  "Webflora engineered a secure, cloud-based EHR and home care module for our lab technicians and visiting nurses. Vitals and diagnostic reports stream directly into patient charts with AES-256 encryption. Smooth execution and outstanding support."
+                  &ldquo;Webflora engineered a secure, cloud-based EHR and home care module for our lab technicians and visiting nurses. Vitals and diagnostic reports stream directly into patient charts with AES-256 encryption. Smooth execution and outstanding support.&rdquo;
                 </p>
               </div>
 
@@ -779,7 +780,7 @@ export default function EHRSoftwarePage() {
             Build Your Compliant EMR System Today
           </h2>
           <p className="text-neutral-400 text-lg max-w-2xl mx-auto font-light">
-            Elevate patient trust, optimize your administrative hours, and own your database code forever. Let's discuss your requirements.
+            Elevate patient trust, optimize your administrative hours, and own your database code forever. Let&apos;s discuss your requirements.
           </p>
           <div className="flex justify-center">
             <Link 
@@ -792,6 +793,11 @@ export default function EHRSoftwarePage() {
           </div>
         </div>
       </section>
+
+      {/* -------------------------------------------------------------------- */}
+      {/* RELATED SOFTWARE SUITE & INTERNAL ECOSYSTEM LINKS                    */}
+      {/* -------------------------------------------------------------------- */}
+      <RelatedSoftwareSection currentSlug="/electronic-health-records-software" />
 
       {/* FAQs */}
       <section className="relative z-10 py-16">

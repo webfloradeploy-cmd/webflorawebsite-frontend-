@@ -50,6 +50,7 @@ import {
 import ClientMarquee from "../Components/ClientMarquee";
 import SEOContentBlock from "../Components/SEOContentBlock";
 import API_BASE_URL from "../config";
+import RelatedSoftwareSection from "../Components/RelatedSoftwareSection";
 
 // Interactive Attendance Simulator Kiosk
 const AttendanceSimulator = () => {
@@ -390,15 +391,15 @@ export default function AttendanceSoftwarePage() {
             <div className="inline-flex items-center gap-2 bg-white/[0.04] border border-white/10 rounded-full px-3 py-1 backdrop-blur-md">
               <div className="w-2 h-2 rounded-full bg-[#FF3B00] animate-pulse" />
               <span className="text-[10px] sm:text-xs font-semibold tracking-wider text-neutral-200 uppercase">
-                SIMPLE & ACCURATE ATTENDANCE SOFTWARE
+                ATTENDANCE MANAGEMENT SYSTEM • PATNA, BIHAR
               </span>
             </div>
             
             {/* Simple Headline */}
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight sm:leading-[1.15] text-white">
-              Smart Attendance <br className="hidden sm:inline" />
+              Attendance Management <br className="hidden sm:inline" />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-orange-500 to-[#FF3B00] font-extrabold">
-                Management System
+                System in Patna, Bihar
               </span>
             </h1>
 
@@ -420,7 +421,7 @@ export default function AttendanceSoftwarePage() {
             
             {/* Simple Subtitle */}
             <p className="text-neutral-300 text-sm sm:text-base lg:text-lg font-light leading-relaxed max-w-2xl">
-              Track employee and student attendance easily with Webflora&apos;s <Link href="/it-company-in-patna/software-development-company-in-patna" className="text-[#FF3B00] hover:underline font-medium">custom software development</Link>. Use <Link href="/it-company-in-patna/ai-chatbot-company-in-patna" className="text-white hover:text-[#FF3B00] underline decoration-orange-500/50">AI face recognition</Link>, dynamic QR codes, <strong>eSSL biometric software</strong>, RFID cards, or <Link href="/it-company-in-patna/mobile-app-development-company-in-patna" className="text-white hover:text-[#FF3B00] underline decoration-orange-500/50">mobile GPS tracking</Link> — all managed in one central <strong>attendance management system</strong>.
+              Track employee and student attendance easily across Patna and Bihar with Webflora&apos;s custom software. Use AI face recognition, dynamic QR codes, <strong>eSSL biometric software</strong>, RFID cards, or <Link href="/hrms-software-in-patna" className="text-[#FF3B00] hover:underline font-medium">automated HRMS payroll integration</Link> across Patna, Gaya, Muzaffarpur, Bhagalpur, and Darbhanga — all managed in one central <strong>attendance management system</strong>.
             </p>
             
             {/* Action Buttons */}
@@ -1031,18 +1032,18 @@ export default function AttendanceSoftwarePage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           <Link
-            href="/it-company-in-patna/software-development-company-in-patna"
+            href="/hrms-software-in-patna"
             className="group p-6 rounded-2xl bg-[#080808] border border-white/10 hover:border-[#FF3B00]/40 transition-all duration-300 space-y-3 hover:translate-y-[-2px]"
           >
             <div className="w-10 h-10 rounded-xl bg-[#FF3B00]/10 border border-[#FF3B00]/20 flex items-center justify-center text-[#FF3B00] group-hover:bg-[#FF3B00] group-hover:text-white transition-colors">
-              <Cpu size={20} />
+              <Users size={20} />
             </div>
             <h3 className="text-base font-bold text-white group-hover:text-[#FF3B00] transition-colors flex items-center justify-between">
-              Software Company Patna
+              HRMS Software Patna
               <ArrowRight size={14} className="opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" />
             </h3>
             <p className="text-neutral-400 text-xs font-light leading-relaxed">
-              Custom ERP, HRMS, CRM, and cloud business software development.
+              Automated payroll, leave approvals, EPF/ESIC compliance &amp; WhatsApp slips.
             </p>
           </Link>
 
@@ -1160,6 +1161,11 @@ export default function AttendanceSoftwarePage() {
         </div>
       </section>
 
+      {/* -------------------------------------------------------------------- */}
+      {/* RELATED SOFTWARE SUITE & INTERNAL ECOSYSTEM LINKS                    */}
+      {/* -------------------------------------------------------------------- */}
+      <RelatedSoftwareSection currentSlug="/attendance-management-software" />
+
       {/* Simple FAQs */}
       <section className="relative z-10 py-24 px-6 max-w-4xl mx-auto border-t border-white/5">
         <div className="text-center mb-16 space-y-4">
@@ -1197,6 +1203,14 @@ export default function AttendanceSoftwarePage() {
           <FAQItem
             question="7. How does the system calculate monthly payroll?"
             answer="Late marks, overtime, shift allowances, and leave balances calculate automatically and export directly to Tally Prime or Excel in minutes."
+          />
+          <FAQItem
+            question="8. Why choose Webflora for your attendance management system in Patna, Bihar?"
+            answer="Webflora offers an 8-in-1 hybrid attendance system combining AI CCTV face recognition, dynamic QR codes, eSSL biometric software integration, and field GPS tracking. We provide flat-rate software options with 100% source code ownership, zero per-user SaaS tax, offline edge sync, and local on-site support in Patna, Bihar."
+          />
+          <FAQItem
+            question="9. How does the face recognition attendance system stop buddy punching and proxy punches?"
+            answer="Our face scanning attendance system uses 3D ISO-certified liveness detection to verify real human presence in 0.5 seconds, preventing photos, videos, or mobile screen spoofing."
           />
         </div>
       </section>

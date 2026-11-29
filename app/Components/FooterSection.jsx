@@ -126,9 +126,16 @@ export default function FooterSection() {
                 title="Product"
                 links={[
                   { text: "Home", url: "/" },
+                  { text: "HRMS Software in Patna", url: "/hrms-software-in-patna" },
+                  { text: "CRM Software in Patna", url: "/crm-software-in-patna" },
+                  { text: "ERP Software in Patna", url: "/erp-software-in-patna" },
+                  { text: "Billing Software in Patna", url: "/billing-software-in-patna" },
+                  { text: "School ERP Software in Patna", url: "/school-erp-software-in-patna" },
+                  { text: "WhatsApp Automation in Patna", url: "/whatsapp-automation-company-in-patna" },
+                  { text: "Pharmacy & Lab Software in Patna", url: "/pharmacy-and-lab-software-in-patna" },
+                  { text: "Attendance Software", url: "/attendance-management-software" },
                   { text: "AI Calling Agent", url: "/ai-calling-agent" },
                   { text: "AI Chatbots", url: "/it-company-in-patna/ai-chatbot-company-in-patna" },
-                  { text: "Attendance Software", url: "/attendance-management-software" },
                   { text: "EHR Software", url: "/electronic-health-records-software" },
                   { text: "About us", url: "/about" },
                   { text: "Services", url: "/it-company-in-patna" },
@@ -167,7 +174,7 @@ export default function FooterSection() {
                 </div>
                 <div className="flex items-start gap-3">
                   <IconCircle icon="solar:map-point-linear" />
-                  <span className="leading-snug">NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar, 800016, India</span>
+                  <span className="leading-snug">Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027</span>
                 </div>
                 <div className="flex items-center gap-3 whitespace-nowrap">
                   <IconCircle icon="solar:phone-linear" />

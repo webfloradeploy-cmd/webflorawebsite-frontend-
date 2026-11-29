@@ -220,7 +220,7 @@ export default function SoftwareDevelopmentPatnaPage() {
         name: "Feedrani Animal Feed Manufacturing & Wholesale Trading ERP",
         link: "/case-studies/feedrani-website-development-case-study"
       },
-      learnMoreUrl: "/software-development-company-in-patna"
+      learnMoreUrl: "/erp-software-in-patna"
     },
     {
       id: "crm",
@@ -240,9 +240,9 @@ export default function SoftwareDevelopmentPatnaPage() {
       bestSuitedFor: "B2B trading distributors, logistics shipment trackers, real estate builders, and sales teams.",
       relatedProject: {
         name: "Brijrani Goods Trading & LogiSafe Shipment Tracking CRM",
-        link: "/software-development-company-in-patna"
+        link: "/crm-software-in-patna"
       },
-      learnMoreUrl: "/software-development-company-in-patna"
+      learnMoreUrl: "/crm-software-in-patna"
     },
     {
       id: "hrms",
@@ -264,7 +264,7 @@ export default function SoftwareDevelopmentPatnaPage() {
         name: "Team Excellent QR Code & Biometric Attendance System",
         link: "/attendance-management-software"
       },
-      learnMoreUrl: "/attendance-management-software"
+      learnMoreUrl: "/hrms-software-in-patna"
     },
     {
       id: "hospital",
@@ -306,9 +306,9 @@ export default function SoftwareDevelopmentPatnaPage() {
       bestSuitedFor: "Schools, colleges, coaching institutes, and educational academies across Bihar.",
       relatedProject: {
         name: "Team Excellent Career Institute ERP & Exam Portal",
-        link: "/industries/education"
+        link: "/school-erp-software-in-patna"
       },
-      learnMoreUrl: "/industries/education"
+      learnMoreUrl: "/school-erp-software-in-patna"
     },
     {
       id: "inventory",
@@ -328,9 +328,9 @@ export default function SoftwareDevelopmentPatnaPage() {
       bestSuitedFor: "Wholesalers, distributors, supermarkets, pharmacies, retail chains, and manufacturing plants.",
       relatedProject: {
         name: "Multi-Warehouse B2B Retail & Stock Sync Engine",
-        link: "/ecommerce-website-development"
+        link: "/erp-software-in-patna"
       },
-      learnMoreUrl: "/ecommerce-website-development"
+      learnMoreUrl: "/erp-software-in-patna"
     },
     {
       id: "billing",
@@ -350,9 +350,9 @@ export default function SoftwareDevelopmentPatnaPage() {
       bestSuitedFor: "Retail shops, wholesale traders, contractors, service vendors, and distribution outlets.",
       relatedProject: {
         name: "High-Speed Counter POS & Invoicing System",
-        link: "/software-development-company-in-patna"
+        link: "/billing-software-in-patna"
       },
-      learnMoreUrl: "/software-development-company-in-patna"
+      learnMoreUrl: "/billing-software-in-patna"
     },
     {
       id: "ai",
@@ -372,9 +372,9 @@ export default function SoftwareDevelopmentPatnaPage() {
       bestSuitedFor: "High-inquiry brands, clinics, coaching institutes, customer service desks, and fast-growing startups.",
       relatedProject: {
         name: "Vegavan AI – Autonomous Chatbot & Support Automation",
-        link: "/case-studies/case-study-vegavan-ai-smart-ai-chatbot"
+        link: "/whatsapp-automation-company-in-patna"
       },
-      learnMoreUrl: "/it-company-in-patna/ai-automation-company-in-patna"
+      learnMoreUrl: "/whatsapp-automation-company-in-patna"
     }
   ];
 
@@ -537,7 +537,7 @@ export default function SoftwareDevelopmentPatnaPage() {
     },
     {
       q: "Is Webflora Technologies a software development company in Patna?",
-      a: "Yes. Webflora Technologies is a Patna-based software development and digital solutions company with its corporate headquarters located at Saketpuri, Bajar Samiti, Patna, Bihar. We build custom software for businesses across Bihar and pan-India."
+      a: "Yes. Webflora Technologies is a Patna-based software development and digital solutions company with its corporate headquarters located at Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027. We build custom software for businesses across Bihar and pan-India."
     },
     {
       q: "What software does Webflora Technologies develop?",
@@ -764,7 +764,7 @@ export default function SoftwareDevelopmentPatnaPage() {
                     <strong className="text-white font-medium">Webflora Technologies</strong> is a Patna-based software development company providing custom software, <Link href="/attendance-management-software" className="text-[#ff3b00] hover:underline font-medium">ERP</Link>, CRM, <Link href="/it-company-in-patna/website-development-company-in-patna" className="text-[#ff3b00] hover:underline font-medium">web applications</Link>, <Link href="/it-company-in-patna/mobile-app-development-company-in-patna" className="text-[#ff3b00] hover:underline font-medium">mobile applications</Link>, and <Link href="/it-company-in-patna/ai-automation-company-in-patna" className="text-[#ff3b00] hover:underline font-medium">business automation solutions</Link> for businesses across Bihar and India.
                   </p>
                   <p className="text-neutral-300 text-xs sm:text-sm leading-relaxed font-light">
-                    Headquartered near NMCH College at Saketpuri, Bajar Samiti in Patna, the company builds high-performance digital systems tailored to exact business workflows with full source code ownership. Explore our <Link href="/case-studies" className="text-neutral-100 hover:text-[#ff3b00] underline font-medium">verified customer case studies</Link>.
+                    Headquartered at Mother Teresa Path, West Ramkrishna Nagar in Patna, the company builds high-performance digital systems tailored to exact business workflows with full source code ownership. Explore our <Link href="/case-studies" className="text-neutral-100 hover:text-[#ff3b00] underline font-medium">verified customer case studies</Link>.
                   </p>
                 </div>
                 <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-neutral-200 font-medium">
@@ -792,7 +792,7 @@ export default function SoftwareDevelopmentPatnaPage() {
                     Serving businesses throughout Patna including Boring Road, Kankarbagh, Bailey Road, Fraser Road, Patliputra Colony, Danapur, Rajendra Nagar, and greater Bihar with on-site discovery workshops and continuous local support.
                   </p>
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-mono text-neutral-200">
-                    <div className="p-2.5 rounded-lg bg-black/40 border border-white/5">🏢 Saketpuri HQ</div>
+                    <div className="p-2.5 rounded-lg bg-black/40 border border-white/5">🏢 Ramkrishna Nagar HQ</div>
                     <div className="p-2.5 rounded-lg bg-black/40 border border-white/5">📍 Boring Road</div>
                     <div className="p-2.5 rounded-lg bg-black/40 border border-white/5">📍 Kankarbagh</div>
                     <div className="p-2.5 rounded-lg bg-black/40 border border-white/5">📍 Bailey Road</div>
@@ -801,7 +801,7 @@ export default function SoftwareDevelopmentPatnaPage() {
                   </div>
                 </div>
                 <div className="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-neutral-200">
-                  <span>Pin: 800016 • Bihar</span>
+                  <span>Pin: 800027 • Bihar</span>
                   <Link href="/contact" className="text-[#ff3b00] hover:underline font-medium">Schedule In-Person Meeting →</Link>
                 </div>
               </div>
@@ -1010,7 +1010,7 @@ export default function SoftwareDevelopmentPatnaPage() {
                   Patna-Based Development Team
                 </h3>
                 <p className="text-neutral-300 text-xs sm:text-sm font-light leading-relaxed mb-4">
-                  Webflora Technologies operates from its headquarters at Saketpuri, Bajar Samiti, Patna, Bihar, offering local in-person meetings, requirement workshops, and direct regional accountability.
+                  Webflora Technologies operates from its headquarters at Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar 800027, offering local in-person meetings, requirement workshops, and direct regional accountability.
                 </p>
                 <Link href="/contact" aria-label="Visit Patna Office Coordinates" className="text-xs text-[#ff3b00] hover:underline font-mono font-medium">
                   Visit Patna Office Coordinates →
@@ -1369,7 +1369,7 @@ export default function SoftwareDevelopmentPatnaPage() {
                     <Phone className="w-4 h-4 text-[#ff3b00]" /> +91 8540814729
                   </a>
                   <div className="text-xs text-neutral-300 mt-2 font-mono">
-                    Saketpuri, Bajar Samiti, Patna, Bihar – 800016
+                    Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar – 800027
                   </div>
                 </div>
               </div>
@@ -1418,7 +1418,7 @@ export default function SoftwareDevelopmentPatnaPage() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6 border-t border-white/10 text-xs sm:text-sm text-neutral-300">
                 <div className="text-center md:text-left">
                   <span className="text-white font-medium block mb-1">Corporate Headquarters</span>
-                  <span>NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri, Patna, Bihar – 800016, India.</span>
+                  <span>Mother Teresa Path, West Ramkrishna Nagar, Patna, Bihar – 800027, India.</span>
                 </div>
                 <div className="text-center">
                   <span className="text-white font-medium block mb-1">MSME / Udyam Credentials</span>

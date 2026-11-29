@@ -18,15 +18,15 @@ export const COMPANY_INFO = {
   priceRange: "$$",
   udyam: "UDYAM-BR-26-0183379",
   address: {
-    streetAddress: "NMCH College, Bajar Samiti, New Kunj Colony, Saketpuri",
+    streetAddress: "Mother Teresa Path, West Ramkrishna Nagar",
     addressLocality: "Patna",
     addressRegion: "Bihar",
-    postalCode: "800016",
+    postalCode: "800027",
     addressCountry: "IN"
   },
   geo: {
-    latitude: "25.594095",
-    longitude: "85.137566"
+    latitude: "25.5684",
+    longitude: "85.1502"
   },
   socials: [
     "https://www.linkedin.com/company/webfloratechnologies/",
@@ -571,12 +571,16 @@ export function buildSearchActionSchema() {
 export function buildSiteNavigationElementSchema(items = []) {
   const defaultItems = [
     { name: "Home", url: `${BASE_URL}` },
-    { name: "About Us", url: `${BASE_URL}/about` },
     { name: "Services", url: `${BASE_URL}/it-company-in-patna` },
+    { name: "Software", url: `${BASE_URL}/software` },
+    { name: "Industries", url: `${BASE_URL}/industries` },
+    { name: "Locations", url: `${BASE_URL}/locations` },
+    { name: "About Us", url: `${BASE_URL}/about` },
     { name: "Attendance Software", url: `${BASE_URL}/attendance-management-software` },
     { name: "EHR Software", url: `${BASE_URL}/electronic-health-records-software` },
     { name: "Case Studies", url: `${BASE_URL}/case-studies` },
     { name: "Blog", url: `${BASE_URL}/blog` },
+    { name: "Career", url: `${BASE_URL}/career` },
     { name: "Contact", url: `${BASE_URL}/contact` }
   ];
   const list = items.length > 0 ? items : defaultItems;
@@ -593,11 +597,23 @@ export function buildSiteNavigationElementSchema(items = []) {
 }
 
 // 29. ItemList Schema
-export function buildItemListSchema(items = []) {
+export function buildItemListSchema(items = [], name = "") {
+  const actualItems = Array.isArray(items) 
+    ? items 
+    : Array.isArray(items?.items) 
+      ? items.items 
+      : [];
+  const listName = typeof name === "string" && name 
+    ? name 
+    : typeof items?.name === "string" 
+      ? items.name 
+      : undefined;
+
   return {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "itemListElement": items.map((item, index) => ({
+    ...(listName && { "name": listName }),
+    "itemListElement": actualItems.map((item, index) => ({
       "@type": "ListItem",
       "position": index + 1,
       "name": typeof item === "string" ? item : (item.name || item.title || `Item ${index + 1}`),

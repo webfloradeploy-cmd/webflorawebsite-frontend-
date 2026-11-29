@@ -27,6 +27,12 @@ import {
   Search,
   Menu,
   X,
+  Building,
+  Users,
+  Server,
+  Receipt,
+  FlaskConical,
+  MessageSquare,
 } from "lucide-react";
 
 /* No framer-motion — all animations are pure CSS for zero JS execution cost */
@@ -39,17 +45,31 @@ const navItems = [
     href: "/it-company-in-patna",
     children: [
       { icon: Briefcase, label: "All Services", desc: "Browse all core services we offer.", href: "/it-company-in-patna" },
-      { icon: Search, label: "SEO Services", desc: "Rank #1 on Google & AI search.", href: "/seo-services-in-patna", highlight: true, badge: "GROWTH" },
-      { icon: Phone, label: "AI Calling Agent", desc: "Automated voice calling & AI phone bot.", href: "/ai-calling-agent", highlight: true, badge: "AI VOICE" },
-      { icon: ShoppingBag, label: "eCommerce Dev", desc: "Custom stores, B2B & marketplaces.", href: "/ecommerce-website-development", highlight: true, badge: "HOT" },
       { icon: Globe, label: "Website Dev", desc: "High-performance marketing sites.", href: "/it-company-in-patna/website-development-company-in-patna" },
-      { icon: Bot, label: "AI & Automation", desc: "Custom n8n and workflow agents.", href: "/it-company-in-patna/ai-automation-company-in-patna" },
+      { icon: ShoppingBag, label: "eCommerce Dev", desc: "Custom stores, B2B & marketplaces.", href: "/ecommerce-website-development", highlight: true, badge: "HOT" },
       { icon: Smartphone, label: "App Dev", desc: "Native iOS & Android systems.", href: "/it-company-in-patna/mobile-app-development-company-in-patna" },
-      { icon: Layers, label: "Software Systems", desc: "Enterprise cloud platforms & ERP.", href: "/it-company-in-patna/software-development-company-in-patna" },
-      { icon: Clock, label: "Attendance System", desc: "AI camera, QR & biometric software.", href: "/attendance-management-software", highlight: true, badge: "NEW" },
+      { icon: Bot, label: "AI & Automation", desc: "Custom n8n and workflow agents.", href: "/it-company-in-patna/ai-automation-company-in-patna" },
+      { icon: Phone, label: "AI Calling Agent", desc: "Automated voice calling & AI phone bot.", href: "/ai-calling-agent", highlight: true, badge: "AI VOICE" },
+      { icon: Search, label: "SEO Services", desc: "Rank #1 on Google & AI search.", href: "/seo-services-in-patna", highlight: true, badge: "GROWTH" },
       { icon: Share2, label: "Digital Growth", desc: "ROI-driven marketing campaigns.", href: "/it-company-in-patna/digital-marketing-agency-in-patna" },
-      { icon: Bot, label: "AI Chatbots", desc: "Autonomous support agents.", href: "/it-company-in-patna/ai-chatbot-company-in-patna", highlight: true, badge: "SaaS" },
       { icon: FileText, label: "Case Studies", desc: "Our verified customer stories.", href: "/case-studies" },
+    ],
+  },
+  {
+    icon: Layers,
+    label: "Software",
+    href: "/software",
+    children: [
+      { icon: Users, label: "HRMS", desc: "HR, payroll & leave management.", href: "/hrms-software-in-patna" },
+      { icon: Users, label: "CRM", desc: "Leads, pipeline & follow-ups.", href: "/crm-software-in-patna" },
+      { icon: Server, label: "ERP", desc: "Inventory, finance & operations.", href: "/erp-software-in-patna" },
+      { icon: Receipt, label: "Billing & Inventory", desc: "GST billing, POS & stock control.", href: "/billing-software-in-patna" },
+      { icon: GraduationCap, label: "School / Coaching ERP", desc: "Admissions, fees & exams.", href: "/school-erp-software-in-patna" },
+      { icon: Heart, label: "Clinic / Hospital", desc: "Patient records, OPD & billing.", href: "/electronic-health-records-software" },
+      { icon: FlaskConical, label: "Pharmacy & Lab", desc: "Diagnostic reports & medicine batch.", href: "/pharmacy-and-lab-software-in-patna" },
+      { icon: Clock, label: "Attendance System", desc: "AI camera, QR & biometric.", href: "/attendance-management-software", highlight: true, badge: "NEW" },
+      { icon: MessageSquare, label: "WhatsApp Automation", desc: "Instant alerts, bots & campaigns.", href: "/whatsapp-automation-company-in-patna", highlight: true, badge: "HOT" },
+      { icon: Layers, label: "Custom Software", desc: "Bespoke enterprise cloud systems.", href: "/it-company-in-patna/software-development-company-in-patna" },
     ],
   },
   {
@@ -82,9 +102,16 @@ const navItems = [
       { icon: Globe, label: "Patna", desc: "Headquarters & software hub in Patna.", href: "/it-company-in-patna", highlight: true, badge: "HQ" },
     ],
   },
-  { icon: Info, label: "About", href: "/about" },
-  { icon: BookOpen, label: "Blog", href: "/blog" },
-  { icon: Trophy, label: "Career", href: "/career" },
+  {
+    icon: Building,
+    label: "Company",
+    href: "/about",
+    children: [
+      { icon: Info, label: "About", desc: "Our story, mission & engineering team.", href: "/about" },
+      { icon: BookOpen, label: "Blog", desc: "Tech insights, guides & industry updates.", href: "/blog" },
+      { icon: Trophy, label: "Career", desc: "Join our high-performing team.", href: "/career", highlight: true, badge: "HIRING" },
+    ],
+  },
   { icon: Phone, label: "Contact", href: "/contact" },
 ];
 
@@ -108,6 +135,7 @@ export default function Navbar() {
   }, [mobileOpen]);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMobileOpen(false);
     setMobileSubmenuOpen(null);
   }, [pathname]);
@@ -230,35 +258,6 @@ export default function Navbar() {
                               </Link>
                             );
                           })}
-                        </div>
-
-                        {/* Featured AI Voice Calling Agent Banner */}
-                        <div className="mt-3 pt-3 border-t border-white/10">
-                          <Link
-                            href="/ai-calling-agent"
-                            className="group/btn relative flex items-center justify-between gap-3 p-3 rounded-xl bg-gradient-to-r from-[#FF3B00]/20 via-[#FF3B00]/10 to-transparent border border-[#FF3B00]/30 hover:border-[#FF3B00] transition-all duration-300"
-                          >
-                            <div className="flex items-center gap-3">
-                              <div className="w-8 h-8 rounded-lg bg-[#FF3B00] text-white flex items-center justify-center shadow-[0_0_15px_rgba(255,59,0,0.5)]">
-                                <Phone size={16} className="animate-pulse" />
-                              </div>
-                              <div>
-                                <div className="text-xs font-bold text-white flex items-center gap-2">
-                                  <span>AI Calling Agent</span>
-                                  <span className="text-[9px] font-black uppercase tracking-wider bg-white text-black px-1.5 py-0.5 rounded">
-                                    NEW
-                                  </span>
-                                </div>
-                                <div className="text-[11px] text-neutral-300 font-light">
-                                  Automate customer voice calls 24/7 with human-like AI
-                                </div>
-                              </div>
-                            </div>
-                            <div className="flex items-center gap-1 text-xs font-bold text-[#FF3B00] group-hover/btn:translate-x-1 transition-transform pr-2">
-                              <span>Explore</span>
-                              <span>→</span>
-                            </div>
-                          </Link>
                         </div>
                       </div>
                     </div>

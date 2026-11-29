@@ -20,20 +20,24 @@ import {
 export const dynamic = "force-static";
 
 export const metadata = {
-  title: "Attendance Management System & Software in Patna | Face Recognition & Biometric SaaS",
-  description: "Best Attendance Management Software & Face Recognition System in Patna, Bihar. Webflora provides custom SaaS attendance, AI face scanning machines, eSSL biometric software, dynamic QR code attendance, and WhatsApp tracking systems with automated payroll.",
+  title: "Attendance Management System & Software in Patna, Bihar | Webflora",
+  description: "Best Attendance Management System & Software in Patna, Bihar. AI face recognition, eSSL biometric hardware sync, dynamic QR codes, GPS mobile punch & automated payroll.",
   keywords: [
-    "saas attendance",
-    "attendance management system",
-    "face recognition attendance system",
+    "attendance management system in patna",
+    "attendance software in patna",
+    "biometric attendance system patna",
+    "face recognition attendance system bihar",
+    "attendance machine in patna",
+    "essl biometric software patna",
+    "attendance management system bihar",
+    "time attendance software patna",
+    "saas attendance patna",
     "attendance management software",
     "face attendance machine",
-    "essl biometric software",
-    "face scanning attendance system",
     "real time biometric software",
     "e time track lite",
     "attendance manager software",
-    "attendance software",
+    "attendance software bihar",
     "qr code attendance system",
     "rfid attendance system",
     "face attendance system",
@@ -43,17 +47,15 @@ export const metadata = {
     "employee attendance system",
     "online attendance management system",
     "online attendance system",
-    "free attendance management system",
-    "attendance tracking system",
-    "time and attendance system",
-    "attendance software in patna"
+    "attendance tracking system bihar",
+    "time and attendance system"
   ].join(", "),
   alternates: {
     canonical: "https://webfloratechnologies.com/attendance-management-software",
   },
   openGraph: {
-    title: "Attendance Management System | Face Recognition & Biometric SaaS Software",
-    description: "Enterprise Attendance Management Software & Online System with AI face scanning, eSSL biometric software sync, dynamic QR codes, and automated payroll integration.",
+    title: "Attendance Management System in Patna, Bihar | Face Recognition & Biometrics",
+    description: "Enterprise Attendance Management Software & Online System in Patna, Bihar with AI face scanning, eSSL biometric sync, dynamic QR codes, and automated payroll.",
     url: "https://webfloratechnologies.com/attendance-management-software",
     siteName: "Webflora Technologies",
     locale: "en_IN",
@@ -69,8 +71,8 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Attendance Management System | AI Face Recognition & Biometrics",
-    description: "Webflora Technologies builds custom attendance tracking software featuring AI CCTV face recognition, dynamic QR scanning, eSSL biometric hardware sync, and instant WhatsApp alerts.",
+    title: "Attendance Management System in Patna, Bihar | Webflora",
+    description: "Webflora Technologies builds custom attendance tracking software in Patna, Bihar featuring AI CCTV face recognition, dynamic QR scanning, eSSL biometric hardware sync, and instant WhatsApp alerts.",
     images: ["https://webfloratechnologies.com/title-logo.png"],
   },
   other: {
@@ -81,26 +83,26 @@ export const metadata = {
 const jsonLdSchema = [
   buildOrganizationSchema(),
   buildProfessionalServiceSchema({
-    name: "Webflora Technologies - Attendance & Biometric Software Solutions",
+    name: "Webflora Technologies - Attendance & Biometric Software in Patna, Bihar",
     url: "https://webfloratechnologies.com/attendance-management-software"
   }),
   buildServiceSchema({
-    name: "Attendance Management Software Development & Hardware Integration",
+    name: "Attendance Management Software Development in Patna, Bihar",
     serviceType: "Enterprise Attendance & Biometric Software",
-    description: "Custom AI face recognition attendance systems, dynamic QR code attendance, eSSL biometric hardware sync, RFID cards, and automated payroll software.",
-    areaServed: "India"
+    description: "Custom AI face recognition attendance systems, dynamic QR code attendance, eSSL biometric hardware sync, RFID cards, and automated payroll software for businesses in Patna and Bihar.",
+    areaServed: ["Patna", "Bihar", "India"]
   }),
   buildSoftwareApplicationSchema({
-    name: "Webflora AI Face Recognition & Online Attendance Management System",
+    name: "Webflora AI Face Recognition & Attendance Management System Patna",
     operatingSystem: "Web, Android, iOS, Windows, Linux",
     applicationCategory: "BusinessApplication",
-    description: "Enterprise online attendance management system supporting 8 distinct punch modes including face recognition attendance system, dynamic QR code attendance, eSSL biometric software sync, RFID, GPS geofencing, WhatsApp bots, and manual desk sheet logging.",
+    description: "Enterprise online attendance management system in Patna, Bihar supporting 8 distinct punch modes including face recognition attendance system, dynamic QR code attendance, eSSL biometric software sync, RFID, GPS geofencing, WhatsApp bots, and manual desk sheet logging.",
     image: "https://webfloratechnologies.com/title-logo.png",
     url: "https://webfloratechnologies.com/attendance-management-software"
   }),
   buildProductSchema({
-    name: "Webflora Attendance Management SaaS & Enterprise Software",
-    description: "AI-powered biometric face recognition, dynamic QR code, and eSSL hardware-synced attendance software with automated payroll calculation.",
+    name: "Webflora Attendance Management SaaS & Enterprise Software in Patna",
+    description: "AI-powered biometric face recognition, dynamic QR code, and eSSL hardware-synced attendance software with automated payroll calculation in Patna, Bihar.",
     category: "Business SaaS Software",
     image: "https://webfloratechnologies.com/title-logo.png",
     url: "https://webfloratechnologies.com/attendance-management-software",
@@ -109,17 +111,18 @@ const jsonLdSchema = [
     review: {
       authorName: "Vikram Sharma",
       reviewRating: 5,
-      reviewBody: "Webflora's face recognition attendance software eliminated proxy attendance in our organization completely. The automated payroll integration saves us 20+ hours monthly."
+      reviewBody: "Webflora's face recognition attendance software eliminated proxy attendance in our Patna office completely. The automated payroll integration saves us 20+ hours monthly."
     }
   }),
   buildWebPageSchema({
-    name: "Attendance Management System & Software in Patna",
-    description: "Best Attendance Management Software & Face Recognition System in Patna, Bihar.",
+    name: "Attendance Management System & Software in Patna, Bihar",
+    description: "Best Attendance Management Software & Face Recognition System in Patna, Bihar by Webflora Technologies.",
     url: "https://webfloratechnologies.com/attendance-management-software"
   }),
   buildBreadcrumbListSchema([
     { name: "Home", url: "/" },
-    { name: "Attendance Software", url: "/attendance-management-software" }
+    { name: "Software", url: "/attendance-management-software" },
+    { name: "Attendance Management System in Patna", url: "/attendance-management-software" }
   ]),
   buildHowToSchema({
     name: "How to Implement Webflora Attendance Management Software",
